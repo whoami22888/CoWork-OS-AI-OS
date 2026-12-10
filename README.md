@@ -159,15 +159,15 @@ Use `--from openclaw` for OpenClaw, or **Settings > Import** in the app; first-r
 
 | Signal | Current | All time |
 |---|---:|---:|
-| GitHub stars | 569 | n/a |
+| GitHub stars | 570 | n/a |
 | GitHub forks | 112 | n/a |
-| Installer/server downloads | 7,458 | 7,458 |
-| Download delta | +694 | n/a |
-| npm downloads | 769 (last week) | 12,145 |
+| Installer/server downloads | 8,053 | 8,053 |
+| Download delta | +595 | n/a |
+| npm downloads | 768 (last week) | 12,159 |
 | GitHub views, last 14-ish days | unavailable | n/a |
 | GitHub clones, last 14-ish days | unavailable | n/a |
 
-Generated 2026-12-09T16:37:49.395Z. These are public GitHub/npm adoption signals, not active-user or in-app telemetry numbers. All-time values are shown only where the source API provides lifetime coverage. [Full report](docs/public-adoption-stats.md).
+Generated 2026-12-10T18:05:14.001Z. These are public GitHub/npm adoption signals, not active-user or in-app telemetry numbers. All-time values are shown only where the source API provides lifetime coverage. [Full report](docs/public-adoption-stats.md).
 <!-- COWORK_PUBLIC_ADOPTION_STATS_END -->
 
 ## License
